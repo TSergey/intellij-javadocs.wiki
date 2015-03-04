@@ -5,9 +5,9 @@ You can also select a part of code in editor and press "shift + alt + G" or from
 Both of this actions could be executed from the generate popup dialog ("alt + insert").<br/>
 
 Since release 1.0.11 new shortcuts are available:<br/>
-Remove javadocs on current/selected element: "shift + alt + Z"<br/>
-Remove javadocs on all elements of current class: "shift + ctrl + alt + Z"<br/>
-From project view available new  option to Create javadocs for selected folder/files<br/>
-From project view available new  option to Remove javadocs for selected folder/files<br/>
+<li>Remove javadocs on current/selected element: "shift + alt + Z"</li>
+<li>Remove javadocs on all elements of current class: "shift + ctrl + alt + Z"</li>
+<li>From project view available new  option to Create javadocs for selected folder/files</li>
+<li>From project view available new  option to Remove javadocs for selected folder/files</li>
 
 Last plugin archive could be found here: http://plugins.jetbrains.com/plugin/?idea_ce&pluginId=7157
