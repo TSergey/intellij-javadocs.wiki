@@ -12,6 +12,7 @@ The following variables are available in templates:
     For example for Class level javadoc here will be `PsiClass`, for method or constructor - `PsiMethod`, for field - `PsiField`.
 
 Additionally for method level javadocs the following variables are available:
+* `fieldName` - usefull for getter/setter methods. It contains field name for generated method.
 * `isNotVoid` - type boolean. Shows whether method is void or not.
 * `return` - this variable contains string of return type splitted like it was in `name` variable
 * `paramNames` - this variable contains strings map of parameter names splitted like it was in `name` variable (key of map is name of parameter, value is splitted value of parameter name)
