@@ -1,6 +1,5 @@
 Javadoc templates are based on freemarker template engine.
-Freemarker documentation can be found at:
-http://freemarker.org/docs/ref.html
+So, use freemarker docs as template guides.
 
 The following variables are available in any template:
 * `name` - Name of element splitted by character type in camel case.
