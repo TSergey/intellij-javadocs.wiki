@@ -2,7 +2,7 @@ Javadoc templates are based on freemarker template engine.
 Freemarker documentation can be found at:
 http://freemarker.org/docs/ref.html
 
-The following variables are available in templates:
+The following variables are available in any template:
 * `name` - Name of element splitted by character type in camel case.
     For example if classname: SomeClass - `name` variable in template will have the "Some class" value.
 * `partName` - Name of element splitted by character type in camel case without first item in split array.
