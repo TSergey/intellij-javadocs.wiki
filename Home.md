@@ -10,4 +10,4 @@ Since release 1.0.11 new shortcuts are available:<br/>
 <li>From project view available new  option to Create javadocs for selected folder/files</li>
 <li>From project view available new  option to Remove javadocs for selected folder/files</li>
 <br/>
-Last plugin archive could be found here: http://plugins.jetbrains.com/plugin/?idea_ce&pluginId=7157
+Last plugin archive could be found here: https://plugins.jetbrains.com/plugin/7157
