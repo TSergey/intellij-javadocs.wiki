@@ -35,10 +35,10 @@ Or simple template for some methods:<br/>
 <pre>
 /**\n
  * ${name}.\n
-    <#if element.typeParameters?has_content>
+    '''<#if element.typeParameters?has_content>'''
  * \n
-    </#if>
-    <#if element.parameterList.parameters?has_content>
+    '''</#if>'''
+    '''<#if element.parameterList.parameters?has_content>'''
  *\n
     </#if>
     <#list element.parameterList.parameters as parameter>
