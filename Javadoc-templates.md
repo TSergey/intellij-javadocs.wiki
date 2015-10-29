@@ -22,7 +22,7 @@ So, use freemarker docs as template guides.
 
 <br/>
 <br/>
-So, all these variables can be used in templates.
+So, all these variables can be used in templates.<br/>
 For example:
 
 Class level template can looks like:<br/>
