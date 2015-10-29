@@ -25,8 +25,8 @@ So, all these variables can be used in templates.
 For example:
 
 Class level template can looks like:
-`/**\n`
-` * The type ${name}.\n`
+`/**\n`<br/>
+` * The type ${name}.\n`<br/>
 ` */`
 
 Or simple template for some methods:
