@@ -35,15 +35,15 @@ Or simple template for some methods:<br/>
 <pre>
 /**\n
  * ${name}.\n
-    &lt;#if element.typeParameters?has_content>
+    &lt;#if element.typeParameters?has_content&gt;
  * \n
-    </#if>
-    <#if element.parameterList.parameters?has_content>
+    &lt;/#if&gt;
+    &lt;#if element.parameterList.parameters?has_content&gt;
  *\n
-    </#if>
-    <#list element.parameterList.parameters as parameter>
+    &lt;/#if&gt;
+    &lt;#list element.parameterList.parameters as parameter&gt;
  * @param ${parameter.name} the ${paramNames[parameter.name]}\n
-    </#list>
+    &lt;/#list&gt;
  *\n
  * @return the ${return}\n
  */
