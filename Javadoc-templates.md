@@ -25,26 +25,28 @@ So, all these variables can be used in templates.
 For example:
 
 Class level template can looks like:<br/>
-`/**\n`<br/>
-` * The type ${name}.\n`<br/>
-` */`
+<pre>
+/**\n
+ * The type ${name}.\n
+ */
+</pre>
 
 Or simple template for some methods:<br/>
 <pre>
-`/**\n`<br/>
-` * ${name}.\n`<br/>
-`    <#if element.typeParameters?has_content>`<br/>
-` * \n`<br/>
-`    </#if>`<br/>
-`    <#if element.parameterList.parameters?has_content>`<br/>
-` *\n`<br/>
-`    </#if>`<br/>
-`    <#list element.parameterList.parameters as parameter>`<br/>
-` * @param ${parameter.name} the ${paramNames[parameter.name]}\n`<br/>
-`    </#list>`<br/>
-` *\n`<br/>
-` * @return the ${return}\n`<br/>
-` */`
+/**\n
+ * ${name}.\n
+    <#if element.typeParameters?has_content>
+ * \n
+    </#if>
+    <#if element.parameterList.parameters?has_content>
+ *\n
+    </#if>
+    <#list element.parameterList.parameters as parameter>
+ * @param ${parameter.name} the ${paramNames[parameter.name]}\n
+    </#list>
+ *\n
+ * @return the ${return}\n
+ */
 </pre>
 
 For even more examples you can look templates in settings of your IDE.
