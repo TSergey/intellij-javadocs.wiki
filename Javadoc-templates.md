@@ -20,7 +20,8 @@ So, use freemarker docs as template guides.
 **Additionally for field level javadocs the following variables are available:**
 * `typeName` - name of the class where fields is located.
 
-
+<br/>
+<br/>
 So, all these variables can be used in templates.
 For example:
 
