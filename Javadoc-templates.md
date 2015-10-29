@@ -30,6 +30,7 @@ Class level template can looks like:<br/>
 ` */`
 
 Or simple template for some methods:<br/>
+<pre>
 `/**\n`<br/>
 ` * ${name}.\n`<br/>
 `    <#if element.typeParameters?has_content>`<br/>
@@ -44,5 +45,6 @@ Or simple template for some methods:<br/>
 ` *\n`<br/>
 ` * @return the ${return}\n`<br/>
 ` */`
+</pre>
 
 For even more examples you can look templates in settings of your IDE.
