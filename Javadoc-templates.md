@@ -19,3 +19,30 @@ So, use freemarker docs as template guides.
 
 **Additionally for field level javadocs the following variables are available:**
 * `typeName` - name of the class where fields is located.
+
+
+So, all these variables can be used in templates.
+For example:
+
+Class level template can looks like:
+`/**\n`
+` * The type ${name}.\n`
+` */`
+
+Or simple template for some methods:
+`/**\n`
+` * ${name}.\n`
+`    <#if element.typeParameters?has_content>`
+` * \n`
+`    </#if>`
+`    <#if element.parameterList.parameters?has_content>`
+` *\n`
+`    </#if>`
+`    <#list element.parameterList.parameters as parameter>`
+` * @param ${parameter.name} the ${paramNames[parameter.name]}\n`
+`    </#list>`
+` *\n`
+` * @return the ${return}\n`
+` */`
+
+For even more examples you can look templates in settings of your IDE.
