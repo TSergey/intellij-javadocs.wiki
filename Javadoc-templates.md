@@ -20,7 +20,7 @@ So, use freemarker docs as template guides.
 **Additionally for field level javadocs the following variables are available:**
 * `typeName` - name of the class where fields is located.
 
-**Built in variables
+**Other variables:**
 * You can use all built in variables that are available in freemarker library (2.3.23 version): http://freemarker.incubator.apache.org/docs/ref_builtins.html
 
 <br/>
