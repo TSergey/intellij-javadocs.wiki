@@ -20,6 +20,9 @@ So, use freemarker docs as template guides.
 **Additionally for field level javadocs the following variables are available:**
 * `typeName` - name of the class where fields is located.
 
+**Built in variables
+* You can use all built in variables that are available in freemarker library (2.3.23 version): http://freemarker.incubator.apache.org/docs/ref_builtins.html
+
 <br/>
 <br/>
 So, all these variables can be used in templates.<br/>
@@ -29,6 +32,8 @@ Class level template can looks like:<br/>
 <pre>
 /**\n
  * The type ${name}.\n
+ * \n
+ * Created on ${.now?string["MM.dd.yyyy"]} \n
  */
 </pre>
 
