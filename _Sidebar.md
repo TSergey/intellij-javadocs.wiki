@@ -1,0 +1,1 @@
+http://setial.github.io/intellij-javadocs/
