@@ -14,6 +14,9 @@ Since release 1.0.11 new shortcuts are available:<br/>
 <br/>
 Latest plugin archive could be found here: https://plugins.jetbrains.com/plugin/7157
 <br/><br/>
+Templates configuration can be found at page:
+[Templates configuration](https://github.com/setial/intellij-javadocs/wiki/Javadoc-templates)
+<br/><br/>
 Configuration of plugin can be found in regular Intellij Idea settings panel:
 <br/><br/>
 
