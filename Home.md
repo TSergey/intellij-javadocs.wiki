@@ -11,3 +11,7 @@ Since release 1.0.11 new shortcuts are available:<br/>
 <li>From project view available new  option to Remove javadocs for selected folder/files</li>
 <br/>
 Latest plugin archive could be found here: https://plugins.jetbrains.com/plugin/7157
+
+Configuration of plugin can be found in regular Intellij Idea settings panel:
+![Configuration](https://user-images.githubusercontent.com/1842437/75257891-551cb880-57ee-11ea-9d4e-eb28b25e4c3b.png)
+
