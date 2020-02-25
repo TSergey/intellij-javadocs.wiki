@@ -14,6 +14,7 @@ Latest plugin archive could be found here: https://plugins.jetbrains.com/plugin/
 <br/><br/>
 Configuration of plugin can be found in regular Intellij Idea settings panel:
 <br/>
+
 ![Configuration](https://user-images.githubusercontent.com/1842437/75258510-3b2fa580-57ef-11ea-803f-f6fbc41bb804.png)
 ![Configuration](https://user-images.githubusercontent.com/1842437/75258192-c197b780-57ee-11ea-9846-e112fc6f5ef3.png)
 
