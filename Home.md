@@ -1,3 +1,5 @@
+# http://setial.github.io/intellij-javadocs/
+
 Plugin generates java docs for all elements in java classes.<br/>
 To generate javadocs for active element press "shift + alt + G".<br/>
 To generate javadocs for all elements in current java file press "shift + ctrl + alt + G".<br/>
