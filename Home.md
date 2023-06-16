@@ -1,4 +1,4 @@
-### http://setial.github.io/intellij-javadocs/
+### https://tsergey.github.io/intellij-javadocs/
 
 Plugin generates java docs for all elements in java classes.<br/>
 To generate javadocs for active element press "shift + alt + G".<br/>
@@ -15,7 +15,7 @@ Since release 1.0.11 new shortcuts are available:<br/>
 Latest plugin archive could be found here: https://plugins.jetbrains.com/plugin/7157
 <br/><br/>
 Templates configuration can be found at page:
-[Templates configuration](https://github.com/setial/intellij-javadocs/wiki/Javadoc-templates)
+[Templates configuration](https://github.com/TSergey/intellij-javadocs/wiki/Javadoc-templates)
 <br/><br/>
 Configuration of plugin can be found in regular Intellij Idea settings panel:
 <br/><br/>
